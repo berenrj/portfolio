@@ -52,11 +52,11 @@
   }
 
   .theme-toggle[aria-checked="false"] {
-    @apply bg-gray-500;
+    @apply bg-white;
   }
 
   .theme-toggle[aria-checked="true"] {
-    @apply bg-white;
+    @apply bg-gray-500;
   }
 
   .theme-toggle-knob {
@@ -64,11 +64,11 @@
   }
 
   .theme-toggle[aria-checked="false"] .theme-toggle-knob {
-    @apply translate-x-1 bg-white;
+    @apply translate-x-1 bg-gray-500;
   }
 
   .theme-toggle[aria-checked="true"] .theme-toggle-knob {
-    @apply translate-x-7 bg-gray-500;
+    @apply translate-x-7 bg-white;
   }
 
 }

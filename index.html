@@ -40,7 +40,7 @@
             cursor-pointer">
             <!--Dark Mode Toggle-->
             <button id="theme-toggle" type="button" role="switch"  aria-checked="false" aria-label="Toggle Theme"
-            class="theme-toggle">
+            class="theme-toggle ring-1 ring-gray-500">
               <span 
               class="theme-toggle-knob"></span>
             </button>
@@ -161,6 +161,47 @@
               </div>
             </div>
           </a>
+
+          <a id="card" class="card group" href="https://taskly-client-nine.vercel.app/" target="_blank">
+            <!--Image Container-->
+            <div class="card-img-container overflow-hidden">
+              <img id="card-img" class="card-img group-hover:scale-105 group-hover:duration-500" 
+              src="https://taskly-client-nine.vercel.app/taskly-preview-01.jpeg" 
+              alt="Project Image" />
+            </div>
+            <!--Description Container-->
+            <div class="w-full h-[33%] border border-zinc-700 dark:border-neutral-300 rounded-b-md">
+              <!--Project Title-->
+              <h1 class="flex items-center justify-center w-full h-3/5 font-semibold text-lg mx-auto">
+                Taskly To-Do App
+              </h1>
+              <hr class="h-px border-0 bg-zinc-700 dark:bg-neutral-300"/>
+              <!--Skill Icons Container-->
+              <div class="flex w-full h-2/5 items-center justify-evenly flex-wrap gap-y-1">
+                <div class="flex items-center space-x-1 text-sm">
+                  <img src="/icons/MongoDB.svg" class="w-5 h-5" alt="MongoDB" />
+                  <span>MongoDB</span>
+                </div>
+                <div class="flex items-center space-x-1 text-sm">
+                  <img src="/icons/Express.svg" class="w-5 h-5" alt="Express.js" 
+                  style="background-color: #facc15; border-radius: 3px;" />
+                  <span>Express.js</span>
+                </div>                                
+                <div class="flex items-center space-x-1 text-sm">
+                  <img src="/icons/React.svg" class="w-5 h-5" alt="React.js" />
+                  <span>React.js</span>
+                </div>
+                <div class="flex items-center space-x-1 text-sm">
+                  <img src="/icons/Node.js.svg" class="w-5 h-5" alt="Node.js" />
+                  <span>Node.js</span>
+                </div>                
+                <div class="flex items-center space-x-1 text-sm">
+                  <img src="/icons/chakra-ui.svg" class="w-5 h-5" alt="Chakra UI" />
+                  <span>Chakra UI</span>
+                </div>               
+              </div>
+            </div>
+          </a>          
 
           <a id="card" class="card group" href="https://berenrj.github.io/pokemon-search/" target="_blank">
             <!--Image Container-->
@@ -332,7 +373,7 @@
           
           <!--View More Button-->
           <a href="https://github.com/berenrj/" class="more-btn group" id="button-wrapper" target="_blank">
-            <span class="-translate-y-[1.6px]">View More</span>
+            <span class="-translate-y-[1.6px] col-span-full">View More</span>
             <img id="more-icon" src="/icons/arrow-right-solid-full-white.svg" 
             class="block w-4 h-4 ml-[5.5px]
             transform transition-transform duration-100 group-hover:translate-x-[6px]" alt="Right Arrow"/>

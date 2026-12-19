@@ -94,12 +94,12 @@ const removeDarkTheme = () => {
   html.classList.remove("dark");
 }
 
-// Center viewMoreBtn if even number of cards
-if (cards.length % 2 === 0) {
-  viewMoreBtn.classList.add('col-span-full');
-} else {
-viewMoreBtn.classList.remove('col-span-full');
-}
+// Center viewMoreBtn
+// if (cards.length % 2 === 0) {
+//   viewMoreBtn.classList.add('col-span-full');
+// } else {
+// viewMoreBtn.classList.remove('col-span-full');
+// }
 
 // Event Listeners
 main.addEventListener("scroll", () => {
@@ -131,6 +131,12 @@ mdBreakpoint.addEventListener("change", e => {
 window.addEventListener('resize', () => {
   if (window.innerWidth >= 768 && expanded) {
     collapseHeader();
+  }
+  // Center viewMoreBtn if < 1024
+  if (window.innerWidth < 1024) {
+    viewMoreBtn.classList.add('col-span-full');
+  } else {
+    viewMoreBtn.classList.remove('col-span-full');
   }
 });
 
